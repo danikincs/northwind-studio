@@ -1,0 +1,30 @@
+.switch { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); }
+.switch.is-disabled { opacity: 0.5; }
+.switch__text { display: flex; flex-direction: column; }
+.switch__label { font-weight: var(--weight-medium); }
+.switch__desc { font-size: var(--text-sm); color: var(--color-text-muted); }
+.switch__track {
+  flex: none;
+  position: relative;
+  width: 2.9rem;
+  height: 1.7rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-border-strong);
+  cursor: pointer;
+  transition: background var(--duration-base) var(--ease-out);
+}
+.switch__track.is-on { background: var(--color-primary); }
+.switch__track:disabled { cursor: not-allowed; }
+.switch__thumb {
+  position: absolute;
+  top: 0.2rem;
+  left: 0.2rem;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-1);
+  transition: transform var(--duration-base) var(--ease-spring);
+}
+.switch__track.is-on .switch__thumb { transform: translateX(1.2rem); }

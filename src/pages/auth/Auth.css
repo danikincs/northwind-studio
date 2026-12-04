@@ -1,0 +1,18 @@
+.auth { min-height: 100dvh; display: grid; grid-template-columns: 0.9fr 1.1fr; }
+.auth__art { position: relative; isolation: isolate; overflow: hidden; background: var(--color-hero-bg); color: var(--color-hero-text); padding: var(--space-7); display: flex; flex-direction: column; justify-content: space-between; }
+.auth__art::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: var(--texture-grain), var(--texture-lines); opacity: 0.22; mix-blend-mode: overlay; }
+.auth__art::after { content: ''; position: absolute; width: 26rem; height: 26rem; left: -8rem; bottom: -10rem; z-index: -1; border-radius: var(--radius-full); background: var(--color-accent); opacity: 0.4; filter: blur(30px); }
+.auth__quote { font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.15; max-width: 22rem; }
+.auth__by { margin-top: var(--space-4); color: var(--color-hero-muted); }
+.auth__fine { font-size: var(--text-sm); color: var(--color-hero-muted); }
+.auth__main { display: grid; place-items: center; padding: var(--space-6) var(--space-5); }
+.auth__panel { width: 100%; max-width: 26rem; display: flex; flex-direction: column; gap: var(--space-4); }
+.auth__panel h1 { font-size: var(--text-4xl); }
+.auth__mobile-logo { display: none; margin-bottom: var(--space-4); }
+.auth__footer { text-align: center; color: var(--color-text-muted); font-size: var(--text-sm); }
+.auth__footer a { color: var(--color-text); font-weight: var(--weight-semibold); }
+.auth__hint { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); background: var(--color-warning-soft); color: var(--color-warning-text); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); font-size: var(--text-sm); }
+.auth__hint code { font-family: var(--font-mono); font-size: var(--text-xs); }
+.auth__between { display: flex; justify-content: space-between; align-items: center; }
+.auth__between a { font-size: var(--text-sm); }
+@media (max-width: 860px) { .auth { grid-template-columns: 1fr; } .auth__art { display: none; } .auth__mobile-logo { display: block; } }

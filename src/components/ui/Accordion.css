@@ -1,0 +1,8 @@
+.accordion { border-top: 1px solid var(--color-border-strong); }
+.accordion__item { border-bottom: 1px solid var(--color-border-strong); }
+.accordion__item h3 { font-family: var(--font-ui); font-size: inherit; letter-spacing: 0; }
+.accordion__trigger { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); text-align: left; border: 0; background: transparent; padding: var(--space-5) 0; font-family: var(--font-display); font-size: var(--text-xl); cursor: pointer; }
+.accordion__trigger:hover { color: var(--color-accent); }
+.accordion__icon { flex: none; transition: transform var(--duration-base) var(--ease-spring); }
+.accordion__item.is-open .accordion__icon { transform: rotate(45deg); color: var(--color-accent); }
+.accordion__panel { padding: 0 var(--space-7) var(--space-5) 0; color: var(--color-text-muted); max-width: 44rem; }

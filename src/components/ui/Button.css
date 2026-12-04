@@ -1,0 +1,63 @@
+.btn {
+  --btn-bg: var(--color-primary);
+  --btn-fg: var(--color-on-primary);
+  --btn-border: transparent;
+  --btn-bg-hover: var(--color-primary-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-ui);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border: 1.5px solid var(--btn-border);
+  border-radius: var(--radius-full);
+  transition: background var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+}
+.btn:hover:not(:disabled) { background: var(--btn-bg-hover); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:focus-visible { box-shadow: var(--shadow-focus); border-radius: var(--radius-full); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn--sm { height: 2.1rem; padding-inline: var(--space-4); font-size: var(--text-sm); }
+.btn--md { height: 2.75rem; padding-inline: var(--space-5); font-size: var(--text-md); }
+.btn--lg { height: 3.4rem; padding-inline: var(--space-6); font-size: var(--text-lg); }
+.btn--icon-only.btn--sm { width: 2.1rem; padding: 0; }
+.btn--icon-only.btn--md { width: 2.75rem; padding: 0; }
+.btn--icon-only.btn--lg { width: 3.4rem; padding: 0; }
+.btn--full { width: 100%; }
+
+.btn--primary:hover:not(:disabled) { box-shadow: var(--shadow-press); transform: translate(-2px, -2px); }
+.btn--primary:active:not(:disabled) { box-shadow: none; transform: none; }
+
+.btn--secondary {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-text);
+  --btn-border: var(--color-border-strong);
+  --btn-bg-hover: var(--color-bg-sunken);
+}
+.btn--ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-primary);
+  --btn-bg-hover: var(--color-primary-soft);
+}
+.btn--danger {
+  --btn-bg: var(--color-accent);
+  --btn-fg: var(--color-on-accent);
+  --btn-bg-hover: var(--color-accent-hover);
+}
+
+.btn__spinner {
+  width: 1em;
+  height: 1em;
+  border-radius: var(--radius-full);
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  animation: btn-spin 700ms linear infinite;
+}
+@keyframes btn-spin { to { transform: rotate(360deg); } }

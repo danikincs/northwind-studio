@@ -1,0 +1,47 @@
+.field { display: flex; flex-direction: column; gap: var(--space-2); }
+.field__label { font-size: var(--text-sm); font-weight: var(--weight-semibold); display: flex; justify-content: space-between; gap: var(--space-3); }
+.field__optional { font-weight: var(--weight-regular); color: var(--color-text-subtle); }
+.field__help { font-size: var(--text-sm); color: var(--color-text-muted); }
+.field__error { font-size: var(--text-sm); color: var(--color-danger-text); font-weight: var(--weight-medium); }
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding-inline: var(--space-4);
+  transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+}
+.input-wrap:hover { border-color: var(--color-text-subtle); }
+.input-wrap:focus-within { border-color: var(--color-primary); box-shadow: 0 0 0 3px var(--color-primary-soft); }
+.input-wrap.is-invalid { border-color: var(--color-danger); background: var(--color-danger-soft); }
+.input-wrap.is-disabled { opacity: 0.55; background: var(--color-bg-sunken); }
+.input-wrap__leading { color: var(--color-text-muted); display: inline-flex; }
+.input-wrap--sm { height: 2.25rem; }
+.input-wrap--md { height: 2.9rem; }
+.input-wrap--lg { height: 3.5rem; font-size: var(--text-lg); }
+
+.input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+  color: var(--color-text);
+}
+.input::placeholder { color: var(--color-text-subtle); }
+.input:focus-visible { box-shadow: none; }
+.input--textarea {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  resize: vertical;
+  min-height: 7rem;
+}
+.input--textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px var(--color-primary-soft); }
+.input--textarea.is-invalid { border-color: var(--color-danger); background: var(--color-danger-soft); }

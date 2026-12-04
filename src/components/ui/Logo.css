@@ -1,0 +1,8 @@
+.logo { display: inline-flex; align-items: center; gap: var(--space-3); text-decoration: none; color: var(--color-text); }
+.logo__word { font-family: var(--font-display); font-size: var(--text-xl); font-weight: var(--weight-semibold); letter-spacing: var(--tracking-tight); font-variation-settings: 'SOFT' 100, 'WONK' 1; }
+.logo__tile { fill: var(--color-primary); }
+.logo__stroke { stroke: var(--color-on-primary); }
+.logo__dot { fill: var(--color-accent); }
+.logo--inverse { color: var(--color-hero-text); }
+.logo--inverse .logo__tile { fill: var(--color-hero-text); }
+.logo--inverse .logo__stroke { stroke: var(--color-hero-bg); }

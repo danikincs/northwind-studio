@@ -1,0 +1,7 @@
+.chart { width: 100%; height: auto; overflow: visible; }
+.chart__grid { stroke: var(--color-chart-grid); stroke-dasharray: 3 5; }
+.chart__axis { fill: var(--color-text-muted); font-size: 11px; font-family: var(--font-ui); }
+.chart__bar { fill: var(--color-chart-1); transition: opacity var(--duration-fast); }
+.chart__bar--accent { fill: var(--color-chart-2); }
+.chart:hover .chart__bar { opacity: 0.55; }
+.chart .chart__bar:hover { opacity: 1; }

@@ -1,0 +1,20 @@
+.select { position: relative; display: inline-flex; width: 100%; }
+.select__control {
+  appearance: none;
+  width: 100%;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-6) 0 var(--space-4);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: border-color var(--duration-fast);
+}
+.select--md .select__control { height: 2.9rem; }
+.select--sm .select__control { height: 2.25rem; font-size: var(--text-sm); }
+.select__control:hover { border-color: var(--color-text-subtle); }
+.select__control:focus { outline: none; border-color: var(--color-primary); box-shadow: 0 0 0 3px var(--color-primary-soft); }
+.select.is-invalid .select__control { border-color: var(--color-danger); background: var(--color-danger-soft); }
+.select.is-disabled { opacity: 0.55; }
+.select.is-disabled .select__control { cursor: not-allowed; }
+.select__chevron { position: absolute; right: var(--space-3); top: 50%; transform: translateY(-50%); pointer-events: none; color: var(--color-text-muted); }

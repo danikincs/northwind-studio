@@ -1,0 +1,5 @@
+.pagination { display: inline-flex; gap: var(--space-1); }
+.pagination__btn { min-width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border: 1.5px solid transparent; background: transparent; border-radius: var(--radius-full); font-weight: var(--weight-semibold); font-size: var(--text-sm); cursor: pointer; color: var(--color-text); }
+.pagination__btn:hover:not(:disabled):not(.is-current) { background: var(--color-bg-sunken); }
+.pagination__btn.is-current { background: var(--color-primary); color: var(--color-on-primary); }
+.pagination__btn:disabled { opacity: 0.35; cursor: not-allowed; }

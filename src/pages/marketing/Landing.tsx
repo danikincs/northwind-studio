@@ -38,12 +38,6 @@ export function Landing() {
             <p className="hero__note">No card needed. Cancel any time.</p>
           </div>
           <div style={{ position: 'relative' }}>
-            <div className="hero__float">
-              <Avatar name="Mira Halden" size="sm" />
-              <span>
-                <strong>Halden &amp; Rowe</strong> opened your invoice
-              </span>
-            </div>
             <div className="paper-card">
               <div className="paper-card__top">
                 <Badge tone="success" dot>
